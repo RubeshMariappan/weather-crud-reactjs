@@ -1,16 +1,50 @@
-# React + Vite
+# 🌤️ React Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive weather dashboard built with **React** that fetches and displays real-time weather conditions and a 7-day forecast using the **Open-Meteo REST API**.
 
-Currently, two official plugins are available:
+## ✨ Features
+* **Real-Time Weather Data:** Displays current temperature, relative humidity, and wind speed.
+* **7-Day Forecast:** Lists upcoming daily maximum and minimum temperatures.
+* **Async State Management:** Handles loading indicators and API fetch errors gracefully.
+* **Modern UI:** Styled with high-contrast glassmorphism CSS for clear readability.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Tech Stack
+* **Frontend:** React (Hooks: `useState`, `useEffect`)
+* **Styling:** CSS3 (Flexbox & Glassmorphism)
+* **API:** [Open-Meteo Weather Forecast API](https://open-meteo.com)
 
-## React Compiler
+## 🚀 Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+Make sure you have **Node.js** and **npm** installed on your machine.
 
-## Expanding the ESLint configuration
+### Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com
+   ```
+
+2. **Navigate to the project folder**
+   ```bash
+   cd your-repo-name
+   ```
+
+3. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+4. **Start the development server**
+   ```bash
+   npm run dev
+   ```
+   *(Note: Use `npm start` if you created the app with Create React App instead of Vite.)*
+
+## 📚 What I Learned
+* Fetching external REST API data asynchronously using `fetch` and `async/await`.
+* Managing component lifecycle and side effects with `useEffect`.
+* Handling loading states, error boundaries, and nested JSON objects/arrays in React.
+
+## 📄 License
+This project is open-source and available under the [MIT License](LICENSE).
