@@ -1,0 +1,33 @@
+/* 1. Deep, rich sky gradient for strong contrast */
+body {
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #0284c7 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* 2. Dark smoked-glass card so white text stays sharp */
+.weather-card {
+  background: rgba(15, 23, 42, 0.55); /* Darker tint boosts readability */
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  border-radius: 20px;
+  padding: 28px;
+  width: 340px;
+
+  /* 3. Crisp white text with a subtle shadow */
+  color: #ffffff;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Optional: Make secondary labels slightly softer without losing clarity */
+.weather-card p {
+  color: #e2e8f0;
+  font-size: 1.05rem;
+  margin: 10px 0;
+}
